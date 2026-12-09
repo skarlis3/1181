@@ -67,8 +67,6 @@
                 { heading: "Resources" },
                 { label: "Checklists",                 href: "/assignments/p1-checklist.html" },
                 { label: "Grading",                    href: "/assignments/p1-grading.html" },
-                { label: "Simplified Instructions",    href: "/assignments/genre-analysis-simplified.html" },
-                { label: "Example Organization",       href: "/assignments/p1-example-organization-v3.html" },
                 { label: "Example Essays",             href: "/assignments/example-p1.html" },
                 { label: "MLA Style & Citations",      href: "/assignments/mla-style.html" }
               ]
