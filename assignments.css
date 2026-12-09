@@ -147,6 +147,21 @@
   cursor: pointer;
 }
 
+/* Plain sub-points under a checklist item (no checkbox) */
+.checklist-box .checklist-subpoints {
+  margin-top: .25rem;
+}
+.checklist-box .checklist-subpoints li {
+  padding: .15rem 0 .15rem 1.1rem;
+  border-top: none;
+  font-size: .95em;
+}
+.checklist-box .checklist-subpoints li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+}
+
 /* Checked items get muted text */
 .checklist-box input[type="checkbox"]:checked + label {
   color: var(--muted);
